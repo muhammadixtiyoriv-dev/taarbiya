@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.section1{
+    width: 1440px;
+    height: 800px;
+     background: url(https://static.vecteezy.com/system/resources/thumbnails/000/430/906/small_2x/kpnl_ls0n_171021.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.section2{
+    width: 1440px;
+    height: 800px;
+    background: url(https://img2.clipart-library.com/28/food-border-clipart/food-border-clipart-0.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.section3{
+    width: 1440px;
+    height: 800px;
+    background: url(https://static.vecteezy.com/system/resources/previews/056/253/332/non_2x/assorted-food-border-frame-on-transparent-background-free-png.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.section4{
+    width: 1440px;
+    height: 800px;
+    background: url(https://static.vecteezy.com/system/resources/previews/056/253/332/non_2x/assorted-food-border-frame-on-transparent-background-free-png.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; 
+}
+
+.section5{
+    width: 1440px;
+    height: 800px;
+    background: url(https://media.istockphoto.com/id/1030918230/photo/elevated-view-of-frame-made-of-ripe-vegetables-isolated-on-white.jpg?s=612x612&w=0&k=20&c=I0TpB3VzHYeEmVdac77J7QAbMUqU05GwkWKJRF0y3LA=);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.h1{
+    font-size: 30px;
+   color: darkgreen;
+   text-align: center;
+   padding: 0 auto;
+   margin: 0 auto;
+}
+
+.p{
+    font-size: 50px;
+    color: black;
+}
+.h5{
+    font-size: 30px;
+}
+.h5 ul li{
+    font-size: 15px;
+    font-weight: 400;
+}
+
